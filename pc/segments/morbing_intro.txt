@@ -1,0 +1,19 @@
+speaker 2
+bpm 260
+vol 9
+
+im morbing
+r 11
+d4 1, ab4 2, g4 2
+
+im morbing
+r 11
+f4 1, g4 2, f4 2
+
+im morbing im morbing
+r 3
+e4 1, g4 2, f4 2
+r 3
+e4 1, g4 2, f4 2
+
+r 16

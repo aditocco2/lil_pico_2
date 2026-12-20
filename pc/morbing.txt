@@ -1,0 +1,1041 @@
+
+--------------------------------------------------
+morbing_intro.txt
+--------------------------------------------------
+speaker 2
+bpm 260
+vol 9
+
+im morbing
+r 11
+d4 1, ab4 2, g4 2
+
+im morbing
+r 11
+f4 1, g4 2, f4 2
+
+im morbing im morbing
+r 3
+e4 1, g4 2, f4 2
+r 3
+e4 1, g4 2, f4 2
+
+r 16
+
+--------------------------------------------------
+morbing_chorus_1.txt
+--------------------------------------------------
+speaker 2
+bpm 260
+vol 9
+
+morb so scary wonder why he morbs me
+im just morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 1
+
+i wake up and i watch the movie
+every single morning
+e4 1
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+
+i hit up the theater with my homies
+yeah we morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+every meme i laugh at, my heart is warming
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, r 1, g4 1,
+g4 1, r 1, g4 1, r 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+--------------------------------------------------
+morbing_verse_1.txt
+--------------------------------------------------
+speaker 2
+bpm 260
+vol 9
+
+im with all my friends
+yeah we go to watch the movie
+g4 1, g4 1, g4 1, g4 1,
+g4 1, r 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+smuggling the snacks into the place
+cause we are foodies
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 1
+
+if you don't like the movie
+then you must be fruity
+e4 1
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 1, f4 1
+f4 2, f4 2,
+g4 2, f4 2
+
+imma beat you up if you tell me
+that its poopy
+f4 1, c4 1, f4 1, c4 1,
+f4 1, r 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+
+box office made 69 morbillion dollars
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, r 1
+ab4 2, g4 2
+
+made the producers rich
+no longer blue collar
+bpm 520
+g4 2, g4 1, g4 1, g4 2, g4 2
+bpm 260
+g4 1, r 1, g4 1, r 1,
+g4 1, g4 1, g4 1, r 1,
+ab4 2, g4 2
+
+manlets watch the movie they
+get 6 inches taller
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 1, f4 1,
+f4 1, r 1, f4 1, db4 1,
+g4 2, f4 2
+
+when he says it's morbing time
+the whole audience hollers
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, r 1, f4 1, c4 1,
+g4 2, f4 2
+
+life used to be pointless
+but then the movie changed me
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+r 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+all the morb haters
+are just jealous and angry
+g4 1, g4 1, g4 2,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, r 1,
+ab4 2, g4 2
+
+they won't make a film like this
+for another century
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 1, db4 1, f4 1, db4 1,
+g4 2, f4 2
+
+morbed too hard and now i'm banned
+from the elementary
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, r 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+--------------------------------------------------
+morbing_chorus_2.txt
+--------------------------------------------------
+THIS ONE IS ONE BEAT SHORTER THAN THE OTHERS
+TO ACCOUNT FOR "HUGH MUNGUS"
+
+speaker 2
+bpm 260
+vol 9
+
+morb so scary wonder why he morbs me
+im just morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 1
+
+i wake up and i watch the movie
+every single morning
+e4 1
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+
+i hit up the theater with my homies
+yeah we morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+every meme i laugh at, my heart is warming
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, r 1, g4 1,
+g4 1, r 1, g4 1, r 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 1
+
+^ THAT ONE WAS SHORTER BY 1 BEAT
+--------------------------------------------------
+morbing_verse_2.txt
+--------------------------------------------------
+speaker 2
+bpm 260
+vol 9
+
+hugh mungus big chungus among us
+now there's morbius
+g4 1
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+r 2, g4 1, e4 1,
+ab4 1, ab4 1, g4 2
+
+meme is spreading around the world
+like a deadly virus
+g4 1, g4 1, g4 1
+bpm 520, g4 1, g4 1, bpm 260
+g4 1, g4 1, g4 2
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+it's a story about a guy
+who is sus
+f4 1, f4 1, f4 1
+bpm 520, f4 1, f4 1, bpm 260
+f4 1, f4 1, f4 1, r 1
+f4 1, r 1, f4 1, r 1
+g4 2, f4 2
+
+don't pirate the movie or your
+copy will be bogus
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+
+i can make morbius rhyme with banana
+g4 1, g4 1, g4 2,
+g4 1, g4 1, g4 2,
+g4 2, g4 1, e4 1
+ab4 2, g4 2
+
+
+r 11
+
+
+
+
+
+
+
+
+
+morbnana
+e4 1, ab4 2, g4 2
+
+eating morb rinds
+morb fighting in pajamas
+f4 1, f4 1, f4 1, r 1,
+f4 1, r 1, f4 1, r 1,
+f4 1, r 1, f4 1, db4 1,
+g4 2, f4 2
+
+in the crib playing
+morbnite with your grandma
+f4 1, c4 1, f4 1, r 1,
+f4 1, c4 1, f4 1, r 1,
+f4 1, r 1, f4 1, c4 1,
+g4 2, f4 2
+
+morbius was so cool when he
+held out those pills for neo
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+got my phone out streaming it
+during every meal
+g4 1, g4 1, g4 1, g4 1
+g4 1, g4 1, g4 1, r 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+made more money than the
+gdp of israel
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 1, f4 1,
+f4 1, db4 1, f4 2,
+g4 2, f4 2
+
+getting to the credits
+always puts me in my feels
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+--------------------------------------------------
+morbing_chorus_3.txt
+--------------------------------------------------
+this one should be the same as morbing chorus 1
+
+speaker 2
+bpm 260
+vol 9
+
+morb so scary wonder why he morbs me
+im just morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 1
+
+i wake up and i watch the movie
+every single morning
+e4 1
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+
+i hit up the theater with my homies
+yeah we morbing
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, g4 1, e4 1,
+ab4 2, g4 2
+
+every meme i laugh at, my heart is warming
+g4 1, g4 1, g4 1, g4 1,
+g4 1, g4 1, r 1, g4 1,
+g4 1, r 1, g4 1, r 1,
+ab4 2, g4 2
+
+highest grossing film of all time
+im absorbing
+f4 1, f4 1, f4 1, f4 1,
+f4 1, f4 1, f4 2
+f4 2, f4 1, db4 1,
+g4 2, f4 2
+
+5(morbius) im just morbing
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+f4 1, c4 1, f4 1, c4 1,
+g4 2, f4 2
+--------------------------------------------------
+morbing_intro.txt
+--------------------------------------------------
+speaker 2
+bpm 260
+vol 9
+
+im morbing
+r 11
+d4 1, ab4 2, g4 2
+
+im morbing
+r 11
+f4 1, g4 2, f4 2
+
+im morbing im morbing
+r 3
+e4 1, g4 2, f4 2
+r 3
+e4 1, g4 2, f4 2
+
+r 16
+
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_complex.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+i'm morbing
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+e3 1, c3 1, e3 1, c3 1
+
+i'm morbing
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+d3 1, b2 1, d3 1, b2 1
+
+i'm morbing, i'm morbing
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+db3 1, bb2 1, db3 1, bb2 1
+
+e3 1, c3 1, e3 1, c3 1
+c3 1, a2 1, c3 1, a2 1
+c3 1, a2 1, c3 1, a2 1
+d3 1, b2 1, d3 2
+--------------------------------------------------
+morbing_inst_loop_simple.txt
+--------------------------------------------------
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64

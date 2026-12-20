@@ -1,0 +1,22 @@
+speaker 0
+
+bpm 180
+
+vol 5
+
+Mary had a little lamb
+e4 1, d4 1, c4 1, d4 1,
+e4 1, e4 1, e4 1, r 1,
+
+little lamb, little lamb
+d4 1, d4 1, d4 1, r 1
+e4 1, e4 1, e4 1, r 1
+
+Mary had a little lamb
+e4 1, d4 1, c4 1, d4 1,
+e4 1, e4 1, e4 1,
+
+whose fleece was white as snow
+c4 1, 
+d4 1, d4 1, e4 1, d4 1,
+c4 3

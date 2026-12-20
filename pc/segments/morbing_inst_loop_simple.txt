@@ -1,0 +1,32 @@
+speaker 0
+bpm 260
+vol 5
+
+i'm morbing
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+g3 1, c3 1, g3 1, c3 1
+ab3 1, c3 1, g3 1, c3 1
+
+i'm morbing
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+g3 1, b2 1, g3 1, b2 1
+ab3 1, b2 1, g3 1, b2 1
+
+i'm morbing, i'm morbing
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+g3 1, bb2 1, g3 1, bb2 1
+ab3 1, bb2 1, g3 1, bb2 1
+
+g3 1, c3 1, g3 1, c3 1
+f3 1, a2 1, f3 1, a2 1
+f3 1, a2 1, f3 1, a2 1,
+f3 1, b2 1, f3 2
+
+speaker 1
+bpm 260
+vol 5
+
+r 64
