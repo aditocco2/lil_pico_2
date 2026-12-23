@@ -3,6 +3,10 @@
 An IMPROVED music player / tone generator for the Pi Pico (2). Write songs on text files and play
 them off an SD card using passive buzzers.
 
+<img width="2268" height="2033" alt="image1" src="https://github.com/user-attachments/assets/32463a89-1332-46a6-9fd4-6d4e5769b8cb" />
+
+[Video Demo](https://youtu.be/oRW5sp0r0k8)
+
 ## Background
 
 The original [Lil Pico](https://github.com/aditocco2/lil_pico) was a rushed Christmas 2025 gift
@@ -124,6 +128,10 @@ I soldered the components first and built the 3D model around them, but you prob
 now that the model is made. The models for the enclosure are in the `models` folder. Refer to the images below to see how components are arranged.
 
 My soldering job was absolutely horrendous for this. Do your due diligence and look up some perf-board soldering tutorials so you don't suffer the same fate.
+
+<img width="300" height="168" alt="PXL_20261217_054253614" src="https://github.com/user-attachments/assets/ced5f402-9462-459a-a3a1-d782a1437abc" />
+<img width="300" height="168" alt="PXL_20261217_060853875" src="https://github.com/user-attachments/assets/9ec28136-25a6-45e5-8149-9a0b45f7ac6f" />
+<img width="300" height="168" alt="PXL_20261221_184957306" src="https://github.com/user-attachments/assets/131e0343-baf9-49c0-bd1b-74da88e3dea8" />
 
 ## A Disclaimer
 This project should support songs of any reasonable length/tempo. However, the whole song is loaded into memory at once, and that memory is finite. Crazy complex songs with tens of thousands of notes might overload the Pico's memory and cause it to crash.
