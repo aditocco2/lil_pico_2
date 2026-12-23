@@ -118,11 +118,12 @@ Plug in the Pico through USB and insert the SD card.
 
 ## Soldering and 3D Printing
 
-The Pi Pico 2 and SD card go on the bottom prototype board, and the buttons, speakers, and LCD go on the top prototype board.
+This project does not use a custom PCB; two prototype boards were used instead. The Pi Pico 2 and SD card go on the bottom prototype board, and the buttons, speakers, and LCD go on the top prototype board.
 
 I soldered the components first and built the 3D model around them, but you probably would want to do it the other way around
-now that the model is made. The models for the enclosure are in the `models` folder.
+now that the model is made. The models for the enclosure are in the `models` folder. Refer to the images below to see how components are arranged.
+
+My soldering job was absolutely horrendous for this. Do your due diligence and look up some perf-board soldering tutorials so you don't suffer the same fate.
 
 ## A Disclaimer
 This project should support songs of any reasonable length/tempo. However, the whole song is loaded into memory at once, and that memory is finite. Crazy complex songs with tens of thousands of notes might overload the Pico's memory and cause it to crash.
-
