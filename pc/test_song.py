@@ -1,41 +1,34 @@
-# this code is kinda awful but whatever it works
-
 from notes import frequencies
 import numpy as np
 import sounddevice as sd
-from threading import Thread
-import time
 import sys
 
 # Change this to load in your song
 song_file = "morbing.txt"
 
 # Or call it from the command line
-# Example: py test_song.py morbing_chorus.txt
+# Example: py test_song.py morbing.txt
 
 # --------------------------------------------------------------
 
 if len(sys.argv) == 2:
     song_file = sys.argv[1]
 
-speaker_count = 0
-
-cmds = []
-cmd_counters = []
-current_beat_durations_s = []
-
 def main():
+    print(f"Loading song from {song_file}...")
+    cmds = load_song(song_file)
+    print(f"Building sound wave...")
+    wave = build_song(cmds)
 
-    load_song(song_file)
-    s = build_song()    
-    sd.play(s)
-    sd.wait()
+    print("Playing...")
+    sd.play(wave)
+    try:
+        sd.wait()
+        print("Done")
+    except KeyboardInterrupt:
+        print("Ended by user")
 
-# parses the song from a file into a list of commands
-# also resets current song info
 def load_song(filename):
-
-    global cmds, speaker_count, cmd_counters, current_beat_durations_s, next_note_times_s
 
     # The song is a list of lists (tuples/dictionaries are too massive)
     # Each index of the high-level list corresponds to a speaker
@@ -90,60 +83,51 @@ def load_song(filename):
             if not char:
                 break
 
+    return cmds
+
+def build_song(cmds):
     speaker_count = len(cmds)
 
-    # empty the info lists
-    cmd_counters = [0] * speaker_count
-    current_beat_durations_s = [0] * speaker_count
-    next_note_times_s = [0] * speaker_count
+    current_volume = 5
+    speaker_parts = [[] for _ in range(speaker_count)]
+    current_beat_duration_s = 1
 
-def note_to_wave(freq, duration_s, volume, sample_rate=44100):
-    t = np.linspace(0, duration_s, int(sample_rate * duration_s), endpoint=False)
-    wave = volume/10 * np.sin(2 * np.pi * freq * t).astype(np.float32)
-    return wave
+    # iterate over each speaker's part separately because
+    # we are building the whole audio wave at once
+    for s in range(speaker_count):
 
-def build_song():
-    volume = 5
-    speaker_parts = [[] for i in range(speaker_count)]
-    
-    while True:
-        if song_has_ended():
-            break
-
-        for i in range(speaker_count):
-            # if we're past the end of this speaker's part, ignore
-            if cmd_counters[i] >= len(cmds[i]):
-                continue
+        i = 0
+        while (i < len(cmds[s])):
 
             # extract the first and second part of a command from the list
             # based on the current command index
-            first_part = cmds[i][cmd_counters[i]]
-            second_part = cmds[i][cmd_counters[i] + 1]
+            first_part = cmds[s][i]
+            second_part = cmds[s][i + 1]
 
             if first_part == "bpm":
                 # second part is a bpm which we convert to time
-                current_beat_durations_s[i] = 60 / int(second_part)
-                cmd_counters[i] += 2
+                current_beat_duration_s = 60 / int(second_part)
+                i += 2
 
             elif first_part == "vol":
                 # second part is a volume from 0 to 10
-                volume = second_part
-                cmd_counters[i] += 2
+                current_volume = second_part
+                i += 2
 
             # if first part is a note frequency
             elif type(first_part) is int:
                 current_freq = first_part
                 # second part is a number of beats, which we convert to note duration
-                note_duration = second_part * current_beat_durations_s[i]
+                note_duration = second_part * current_beat_duration_s
                 shorten_time = 0
 
                 # if two notes play right next to each other they sound like one note
                 # so we must look ahead to the next note and shorten if that is the case
                 try:
                     lookahead = 2
-                    while type(cmds[i][cmd_counters[i] + lookahead]) is not int:
+                    while type(cmds[s][i + lookahead]) is not int:
                         lookahead += 2
-                    next_freq = cmds[i][cmd_counters[i] + lookahead]
+                    next_freq = cmds[s][i + lookahead]
                     if next_freq == current_freq:
                         # shorten by 1/4 or 100 ms, whichever is smaller
                         note_duration_original = note_duration
@@ -154,47 +138,45 @@ def build_song():
                     pass
 
                 # convert current note to a wave and add it to the end
-                wave = note_to_wave(current_freq, note_duration, volume, 44100)
+                wave = note_to_wave(current_freq, note_duration, current_volume, 44100)
 
-                # Apply a 10ms fade-in and fade-out
+                # Apply a 10ms fade-in and fade-out to avoid snap-crackle-popping
                 fade_samples = int(44100 * 0.01)
                 fade_in = np.linspace(0.0, 1.0, fade_samples)
                 fade_out = np.linspace(1.0, 0.0, fade_samples)
                 wave[:fade_samples] *= fade_in
                 wave[-fade_samples:] *= fade_out
 
-                speaker_parts[i].append(wave)
+                speaker_parts[s].append(wave)
                 if shorten_time > 0:
-                    wave2 = note_to_wave(0, shorten_time, volume, 44100)
-                    speaker_parts[i].append(wave2)
+                    wave2 = note_to_wave(0, shorten_time, current_volume, 44100)
+                    speaker_parts[s].append(wave2)
                 
-                cmd_counters[i] += 2
+                i += 2
 
     # add up all the np waves, zero padding the smaller ones
-    for i in range(speaker_count):
-        speaker_parts[i] = np.concatenate(speaker_parts[i])
+    for s in range(speaker_count):
+        speaker_parts[s] = np.concatenate(speaker_parts[s])
 
-    max_len = max(len(w) for w in speaker_parts)
-    for i in range(len(speaker_parts)):
-        if len(speaker_parts[i]) < max_len:
-            pad_len = max_len - len(speaker_parts[i])
-            speaker_parts[i] = np.pad(speaker_parts[i], (0, pad_len))
-    song = np.sum(speaker_parts, axis=0)
+    max_len = max(len(wave) for wave in speaker_parts)
+    for s in range(speaker_count):
+        if len(speaker_parts[s]) < max_len:
+            pad_len = max_len - len(speaker_parts[s])
+            speaker_parts[s] = np.pad(speaker_parts[s], (0, pad_len))
+
+    master_wave = np.sum(speaker_parts, axis=0)
 
     # Normalize to avoid clipping
-    max_amp = np.max(np.abs(song))
+    max_amp = np.max(np.abs(master_wave))
     if max_amp > 0:
-        song /= max_amp
+        master_wave /= max_amp
 
-    return song
+    return master_wave
 
-def song_has_ended():
-        # if we're past the end of every speaker's part
-        # conclude the song has ended
-        for i in range(speaker_count):
-            if cmd_counters[i] < len(cmds[i]):
-                return False
-        return True
-        
+def note_to_wave(freq, duration_s, volume, sample_rate=44100):
+    t = np.linspace(0, duration_s, int(sample_rate * duration_s), endpoint=False)
+    wave = (volume/10) * np.sin(2 * np.pi * freq * t).astype(np.float32)
+    return wave
+
 if __name__ == "__main__":
     main()
